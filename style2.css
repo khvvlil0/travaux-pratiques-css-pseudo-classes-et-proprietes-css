@@ -1,0 +1,30 @@
+
+p {
+    width: 420px;
+}
+
+p:first-of-type {
+    background-color: #0b6fbf;
+    color: white;
+}
+
+p:nth-of-type(2),
+p:nth-of-type(4) {
+    background-color: #e6f2ff;
+}
+
+p:nth-last-of-type(2) {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+p:empty {
+    border: 2px solid orange;
+    min-height: 16px;
+}
+
+div :not(p) {
+    color: #1e8449;
+    font-style: italic;
+}
+

@@ -1,0 +1,28 @@
+
+a:link,
+a:visited {
+    color: #0b6fbf;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+div {
+    width: 420px;
+    color: gray;
+}
+
+div:target {
+    background-color: #d4edda;
+    color: #1e8449;
+    border: 2px solid #1e8449;
+    font-weight: bold;
+}
+div : {
+  background-color: #e67e22  ;
+  color: 
+}

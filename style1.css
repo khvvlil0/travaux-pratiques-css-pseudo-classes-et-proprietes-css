@@ -1,0 +1,30 @@
+
+input:required {
+    border: 2px solid red;
+}
+
+input:disabled {
+    background-color: #dddddd;
+}
+
+input:read-only {
+    background-color: #eeeeee;
+}
+
+input:valid {
+    border: 2px solid green;
+}
+
+input:invalid {
+    border: 2px solid red;
+}
+
+input:out-of-range {
+    background-color: #ffcccc;
+    color: red;
+    font-weight: bold;
+}
+
+input:checked {
+    outline: 3px solid orange;
+}
